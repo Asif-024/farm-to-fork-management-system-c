@@ -1,0 +1,42 @@
+Username: customer
+Password: customer
+FullName: Mir Asif
+UserType: customer
+ID: 3024
+
+Username: retailer
+Password: retailer
+FullName: Khaja
+UserType: retailer
+ID: 4025
+
+Username: a
+Password: a
+FullName: kaka
+UserType: retailer
+ID: 4026
+
+Username: asif
+Password: asif
+FullName: asif
+UserType: customer
+ID: 3027
+
+Username: farmer
+Password: farmer
+FullName: farmer
+UserType: farmer
+ID: 2028
+
+Username: krishok
+Password: krishok
+FullName: krisgok
+UserType: retailer
+ID: 4029
+
+Username: tahaif
+Password: tahaif
+FullName: ahmod tahaif
+UserType: customer
+ID: 3030
+

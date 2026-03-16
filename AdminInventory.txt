@@ -1,0 +1,5 @@
+Product Name: Tomato                                            | Retail Price: 200.00 TK per KG | Customer Price: 250.00 TK per KG | Stock Limit: 20     KG
+Product Name: coriander                                         | Retail Price: 20.00 TK per KG | Customer Price: 25.00 TK per KG | Stock Limit: 10     KG
+Product Name: Mango                                             | Retail Price: 20.00 TK per KG | Customer Price: 40.00 TK per KG | Stock Limit: 20     KG
+Product Name: onion                                             | Retail Price: 200.00 TK per KG | Customer Price: 250.00 TK per KG | Stock Limit: 10     KG
+Product Name: badhakopi                                         | Retail Price: 200.00 TK per KG | Customer Price: 300.00 TK per KG | Stock Limit: 10     KG

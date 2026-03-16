@@ -1,0 +1,4 @@
+Product Name: Tomato | Retailer ID: 4025 | Stock: 0 | Price: 30.00
+Product Name: Mango | Retailer ID: 4025 | Stock: 2 | Price: 20.00
+Product Name: coriander | Retailer ID: 4025 | Stock: 1 | Price: 20.00
+Product Name: Tomato | Retailer ID: 4029 | Stock: 0 | Price: 30.00

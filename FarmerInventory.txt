@@ -1,0 +1,5 @@
+Farmer Name: farmer | Product Name: Tomato | Quantity: 210
+Farmer Name: farmer | Product Name: Mango | Quantity: 2
+Farmer Name: farmer | Product Name: Onion | Quantity: 200
+Farmer Name: farmer | Product Name: Lemon | Quantity: 1
+Farmer Name: farmer | Product Name: tomato | Quantity: 2

@@ -1,0 +1,23 @@
+Retailer Id: 4025
+Feedback: bad Quality
+
+Retailer Id: 4034
+Feedback: bad stuff
+
+
+
+Retailer Id: 4045
+Feedback: wrong supply
+
+Retailer Id: 4025
+Feedback: posa am
+
+Retailer Id: 4025
+Feedback: ....
+
+Retailer Id: 40
+Feedback: good
+
+Retailer Id: 4025
+Feedback: hhh
+
